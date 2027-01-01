@@ -1,0 +1,9 @@
+# Large binary Fcitx5 dictionary files (hosted via GitHub Releases)
+*.dict
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
